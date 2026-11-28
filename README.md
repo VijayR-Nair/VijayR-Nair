@@ -1,5 +1,20 @@
 # 💫 About Me:
-Hi, I'm Vijay 👋<br>Edge AI Engineer · Smart Sensors · TinyML<br>I'm a Master's graduate in AI for Smart Sensors and Actuators (Hochschule Deggendorf), passionate about deploying intelligent systems on resource-constrained hardware — where machine learning meets the physical world.<br>My thesis was developed in collaboration with Fraunhofer IVV, building a portable gas chromatography device with sensor data processing, PCA, and on-device ML inference.<br><br>🔧 What I Build<br><br>Real-time ML inference on microcontrollers (ESP32, Arduino)<br>Sensor data pipelines — acquisition, processing, feature extraction<br>Computer vision systems for edge deployment<br>IoT systems that work without the cloud<br><br><br>🚀 Featured Projects<br>📟 Analogue Display Recognition System<br>Real-time meter reading using ESP32-CAM + computer vision · 98% accuracy · Currently optimising for full on-device inference via quantization & pruning<br>🧪 Portable GC Device (Fraunhofer IVV)<br>End-to-end sensor system with PCA-based feature extraction and ML classification · Built for real-world field deployment<br><br>🛠️ Tools & Technologies<br>Python TensorFlow Lite Edge Impulse TinyML ESP32 OpenCV scikit-learn Git<br><br>📫 Let's Connect
+Hi, I'm Vijay 👋
+Calibration Engineer · Inertial Sensors (Accel / Gyro / IMU) · Edge ML
+
+I work on calibration and test of high-performance MEMS inertial sensors:
+lab data analysis, test-protocol automation, and helping build new
+test & calibration instruments.
+
+Before that, I did my Master's in AI for Smart Sensors and Actuators
+(Hochschule Deggendorf), with a thesis at Fraunhofer IVV on a portable
+gas-chromatography device with on-device ML inference.
+
+🔧 What I'm into
+- Sensor characterization & calibration (bias, scale factor, misalignment, drift)
+- Lab automation & data pipelines in Python
+- Real-time ML on microcontrollers (ESP32, Arduino)
+- Embedded C/C++ for sensor systems
 
 
 ## 🌐 Socials:

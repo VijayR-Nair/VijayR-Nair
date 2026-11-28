@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hi, I'm Vijay 👋
+Hi, 
+
+I'm Vijay 👋
 Calibration Engineer · Inertial Sensors (Accel / Gyro / IMU) · Edge ML
 
 I work on calibration and test of high-performance MEMS inertial sensors:
